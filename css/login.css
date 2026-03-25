@@ -1,0 +1,88 @@
+*{
+    box-sizing:border-box;
+    
+}
+
+.perfil{
+    display: block;
+    margin: auto;
+}
+.perfil h1{ color: aqua;
+    text-align: center;
+}
+.itens3{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    flex-wrap: wrap;
+     margin: 10px auto;
+     gap: 0px;
+   
+}
+
+.itens3 a{background:oklch(64.5% 0.246 16.439);
+    font-size: 2rem;
+    padding: 5px;
+    border-radius: 3px;
+    margin: auto;
+    color: aliceblue;
+    margin-bottom: 5px;
+
+}
+.acessologin{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+}
+
+.acesso{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+    font-size: 1.1rem;
+    margin: 10px;
+      gap: 10px;
+   
+    
+}
+
+.acesso2,label,input{ 
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+    font-size: 1rem;
+    gap: 15px;
+   
+    
+}
+
+.acesso p{
+   
+    font-size: 12px;
+}
+
+.acesso  button{
+background-color: orange;
+color: aliceblue;
+border: solid 2px yellow;
+border-radius: 8px;
+padding: 5px;
+cursor: pointer;
+animation: aparecer 0.8s ease;
+}
+
+.acesso2  button{
+background-color: orange;
+color: aliceblue;
+border: solid 2px yellow;
+border-radius: 8px;
+padding: 5px;
+cursor: pointer;
+animation: aparecer 0.8s ease;
+}
+
+
+
+

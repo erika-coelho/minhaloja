@@ -1,0 +1,129 @@
+   body{
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+
+.itens1{
+background:linear-gradient(orange,#ff4d4d);
+color: black;
+display: flex;
+justify-content: space-around;
+align-items: center;
+border: 4px;
+margin: 0px;
+padding: 4px;
+margin-top: 10px;
+font-size: 1.5rem;
+ 
+}
+.itens1 button{background:none;}
+
+.itens2{
+ gap: 50px;
+  flex-wrap: wrap;
+}
+
+
+
+.cardprincipal {
+
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+div.cardprodutos {
+    margin: auto;
+    margin-top:0px;
+    border: 1px solid #ccc;
+     width: 200px;
+    height: 400px;
+   text-align: center;
+    margin: 5px;
+    
+}
+
+
+.cardprodutos1{
+       margin-top:0;
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 200px;
+    height: 590px;
+    text-align: center;
+    text-align: center;
+    margin: 20px;
+}
+
+.cardprodutos1 img {
+    width: 100%;
+}
+
+
+.cardprodutos1 p {
+    font-size: 12px;
+  
+}
+
+
+.cardprodutos img {
+    width: 100%;
+}
+div.cardprodutos h3{
+    font-size: 12px;
+    color: green
+}
+
+.vestuarioshort{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+
+.bermudas{
+  margin: auto;
+}
+
+
+input{text-align: center;
+
+}
+
+ul{
+display: flex;
+align-items: center;
+justify-content: center;
+margin-left: -40px;
+
+
+}
+li{
+    background-color:gold;
+    font-size: 10px;
+    padding:  5px;
+    border: black 1px solid;
+    margin: 10px 9px ;
+}
+
+li:hover{
+    background-color:#ff4d4d;
+}
+button {
+  
+    
+    background: green;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 9px;
+}

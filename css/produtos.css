@@ -20,6 +20,10 @@ font-size: 1.5rem;
  
 }
 .itens1 button{background:none;}
+.itens1 h1{
+    font-size: 2.3rem;
+    color: aliceblue;
+}
 
 .itens2{
  gap: 50px;
@@ -48,6 +52,7 @@ div.cardprodutos {
     margin: 5px;
     
 }
+
 
 
 .cardprodutos1{
